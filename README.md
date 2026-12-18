@@ -2,8 +2,8 @@
 
  I'm a PhD student at ETH.
 
+👨‍💻 More about me on my [website](https://dennisgankin.github.io)  
 ☎️ Reach me on [LinkedIn](https://www.linkedin.com/in/dennis-gankin-627005177/)   
-:pencil: Check out my [CV](https://dennisgankin.github.io)
 ___
 
 
